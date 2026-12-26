@@ -1,0 +1,42 @@
+general.import = [
+  "~/.config/alacritty/catppuccin-mocha.toml"
+]
+
+[env]
+TERM = "xterm-256color"
+
+[cursor]
+style = { shape = "Beam", blinking = "Off" }
+
+[font]
+size = 14.0
+
+[font.normal]
+family = "HurmitNerdFont"
+style = "Regular"
+
+[font.bold]
+family = "HurmitNerdFont"
+style = "Bold"
+
+[font.italic]
+family = "HurmitNerdFont"
+style = "Italic"
+
+[font.bold_italic]
+family = "HurmitNerdFont"
+style = "Bold Italic"
+
+[[keyboard.bindings]]
+key = "W"
+mods = "Control"
+action = "Quit"
+
+[scrolling]
+history = 10000
+multiplier = 3
+
+[window]
+opacity = 0.85
+padding = { x = 10, y = 10 }
+dynamic_padding = true

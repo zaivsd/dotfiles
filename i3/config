@@ -19,6 +19,9 @@ exec --no-startup-id xss-lock --transfer-sleep-lock -- i3lock --nofork
 # and nm-applet is a desktop environment-independent system tray GUI for it.
 exec --no-startup-id nm-applet
 
+# Set mouse sensitivity with xinput 
+exec --no-startup-id xinput --set-prop 9 "libinput Accel Speed" -1
+
 exec_always --no-startup-id picom --config ~/.config/picom/picom.conf
 exec_always --no-startup-id feh --bg-scale ~/Pictures/Wallpapers/wallhaven-9m6v78.jpg
 exec_always --no-startup-id ~/.config/polybar/launch.sh
@@ -200,7 +203,7 @@ set $base      #1e1e2e
 set $mantle    #181825
 set $crust     #11111b
 
-# target                 title     bg    text      indicator    border
+# target                 title     bg     text     indicator  border
 client.focused           $mantle   $mauve $mantle  $rosewater $mauve
 client.focused_inactive  $overlay0 $base  $text    $rosewater $overlay0
 client.unfocused         $overlay0 $base  $text    $rosewater $overlay0
